@@ -22,11 +22,11 @@ export function Navbar() {
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     setIsMobileMenuOpen(false);
     
-    if (href.startsWith("/#")) {
+    if (href === "/#testimonials") {
       const isHomePage = window.location.pathname === "/";
       if (isHomePage) {
         e.preventDefault();
-        const id = href.replace("/#", "#");
+        const id = "#testimonials";
         const element = document.querySelector(id);
         if (element) {
           element.scrollIntoView({ behavior: "smooth" });
@@ -44,8 +44,8 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link 
-          href="/#home" 
-          onClick={(e) => handleNavClick(e, "/#home")}
+          href="/"
+          onClick={(e) => handleNavClick(e, "/")}
           className="font-heading text-2xl font-bold tracking-tight text-white"
         >
           Spice<span className="text-orange-500">Haven</span>
@@ -64,8 +64,8 @@ export function Navbar() {
             </Link>
           ))}
           <Link
-            href="/#contact"
-            onClick={(e) => handleNavClick(e, "/#contact")}
+            href="/contact"
+            onClick={(e) => handleNavClick(e, "/contact")}
             className="rounded-full bg-orange-600 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-orange-500 hover:shadow-[0_0_20px_rgba(249,115,22,0.3)]"
           >
             Book Table
@@ -102,8 +102,8 @@ export function Navbar() {
                 </Link>
               ))}
               <Link
-                href="/#contact"
-                onClick={(e) => handleNavClick(e, "/#contact")}
+                href="/contact"
+                onClick={(e) => handleNavClick(e, "/contact")}
                 className="w-full max-w-[200px] text-center rounded-full bg-orange-600 px-6 py-3 text-base font-semibold text-white transition-all hover:bg-orange-500"
               >
                 Book Table

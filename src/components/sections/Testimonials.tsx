@@ -40,7 +40,7 @@ export function Testimonials() {
               </div>
               
               <p className="text-zinc-300 italic mb-8 relative z-10 line-clamp-4">
-                "{testimonial.text}"
+                &quot;{testimonial.text}&quot;
               </p>
               
               <div className="flex items-center gap-4 border-t border-zinc-800 pt-6">

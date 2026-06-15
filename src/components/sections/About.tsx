@@ -50,7 +50,7 @@ export function About() {
                 From aromatic biryanis and sizzling tandoori platters to rich curries and handcrafted desserts, every dish is prepared using fresh ingredients and authentic spices sourced directly from the heart of India.
               </p>
               <p>
-                Whether you're looking for a quick lunch, a family dinner, or a romantic evening, our warm ambiance and dedicated staff ensure an unforgettable culinary journey.
+                Whether you&apos;re looking for a quick lunch, a family dinner, or a romantic evening, our warm ambiance and dedicated staff ensure an unforgettable culinary journey.
               </p>
             </div>
 
