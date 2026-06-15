@@ -1,10 +1,10 @@
 export const navigationLinks = [
-  { name: "Home", href: "/#home" },
-  { name: "About Us", href: "/#about" },
+  { name: "Home", href: "/" },
+  { name: "About Us", href: "/about" },
   { name: "Menu", href: "/menu" },
-  { name: "Gallery", href: "/#gallery" },
+  { name: "Gallery", href: "/gallery" },
   { name: "Testimonials", href: "/#testimonials" },
-  { name: "Contact", href: "/#contact" },
+  { name: "Contact", href: "/contact" },
 ];
 
 export const features = [

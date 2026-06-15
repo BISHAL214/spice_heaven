@@ -1,4 +1,5 @@
 import { MenuSection } from "@/components/sections/MenuSection";
+import { FeaturedDishes } from "@/components/sections/FeaturedDishes";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -21,11 +22,7 @@ export default function MenuPage() {
         </p>
       </div>
       
-      {/* We reuse the MenuSection but it already has its own headings. 
-          To avoid duplicate huge headings, we could pass props, but for now it's fine 
-          as MenuSection has "Discover Our Menu" which works as a section within this page.
-          Wait, MenuSection has its own padding and SectionHeading. Let's just use MenuSection directly 
-          and rely on its styling, but maybe adjust the page wrapper so it's clean. */}
+      <FeaturedDishes />
       <MenuSection />
     </main>
   );
